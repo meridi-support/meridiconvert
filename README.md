@@ -18,12 +18,28 @@ Built from real-life experience, together with AI, through a lot of trial and er
 | 🧮 Units / 単位変換 | 11 categories, ~150 units incl. traditional Japanese units (尺・坪・升), expressions, favorites, history |
 | 📐 Graph paper / 方眼紙の作図 | Click points to get area (m² / 坪 / 畳), perimeter, side lengths and angles; volume with thickness; PNG export |
 | 📏 Shapes / 図形の計算 | 10 plane + 7 solid shapes, triangle solver, slopes (% / 寸勾配 / degrees / 1:n) |
-| 🔢 Numbers / 数の道具 | Scientific calculator, number bases, ratios & tax, scale, dates & working days, Japanese era |
+| 🔢 Numbers / 数の道具 | Scientific calculator, number bases, ratios & tax, scale, dates & working days, Japanese era, 🍳 kitchen measures, 🛒 best value |
 | 🛠 On-site / 現場の計算 | Paper sizes, price per 坪 ⇔ m², lumber, concrete, tiles, stairs, electricity cost, paint & wallpaper |
 | 📈 Graph / グラフ | Up to 5 expressions, sliders, polar, parametric, sequences, regions, implicit equations (x² + y² = 9), area, tangent, f′ & ∫f, curve fitting, table of values, 32 examples |
 
 Every tool has a 🔰 example button, 🔗 share link and 🖨 print view.<br>
 どの道具にも 🔰 例のボタン・🔗 共有リンク・🖨 印刷があります。
+
+## 🆕 New in v1.2.0 / v1.2.0 の新しいこと
+- 🎨 Six themes shared with other Meridi tools: ☀️ Clear sky · 🍵 Gentle · 🌿 Fresh green / 🌙 Starlight · 🌇 Dusk · ✨ Firefly<br>
+  ほかの Meridi の道具と同じ6テーマ：☀️ 快晴・🍵 やさしい・🌿 新緑／🌙 星あかり・🌇 夕暮れ・✨ 蛍火
+- 🔠 Text size S / M / L<br>
+  文字の大きさを 小・中・大 で切り替え
+- 🔍 Search all units at once (kana, katakana and English all work)<br>
+  全部の単位から探す（ひらがな・カタカナ・英語でも）
+- 📦 Your data is yours: 💾 save / load everything as JSON, 📊 export favorites & history, graph tables and data points as CSV<br>
+  データの持ち出し：💾 JSON でまるごと保存・読み込み、📊 お気に入り・履歴・グラフの表と点を CSV で
+- 🍳 Kitchen measures: tablespoons, teaspoons, cups and rice gō ⇔ grams for 18 ingredients<br>
+  料理のはかり：大さじ・小さじ・カップ・合 ⇔ g（材料18種類）
+- 🛒 Best value: compare 2–4 items at the same amount (per 100 g, per 100 mL, per item…)<br>
+  どっちがお得：2〜4個を同じ量あたりの値段で比べる
+- ✏️ Thicker graph lines by default (thin / normal / thick) so curves don't blend into the grid<br>
+  グラフの線を太く（細い・ふつう・太い）。線が方眼にまぎれない
 
 ## 📈 Graph tab highlights / グラフのタブ
 - Type it the usual way: `2x+1`, `3(x+1)`, `x^2` (shown as x²), full-width characters OK — parsed without `eval`<br>
@@ -50,6 +66,8 @@ Every tool has a 🔰 example button, 🔗 share link and 🖨 print view.<br>
   入力欄は 16px。iPhone で欄を押しても勝手に拡大されません
 - 📱 Leaves space for the notch and home bar (also in landscape)<br>
   ノッチ・ホームバーをよける余白（横向きでも）
+- 🔠 Text size S / M / L for easier reading<br>
+  文字の大きさを 小・中・大 で選べます
 - 📦 Single HTML file — no install, no account<br>
   インストールも登録もいりません
 
@@ -62,10 +80,12 @@ Every tool has a 🔰 example button, 🔗 share link and 🖨 print view.<br>
   試験で使える電卓の代わりではありません。
 - Public holidays are not included in the working-day calculator.<br>
   営業日の計算に祝日は含まれていません。
+- Kitchen weights are rough guides for level spoonfuls; they vary by product.<br>
+  料理のはかりの重さは、すりきりで量ったときの目安です。
 
 ## Privacy / プライバシー
-- No ads, no sign-up, no tracking cookies. Everything runs in your browser (a share link only goes to whoever you send it to).<br>
-  広告なし・登録なし・追跡用の Cookie なし。計算はすべてブラウザの中で行います（共有リンクは送った相手にだけ届きます）。
+- No ads, no sign-up, no tracking cookies. Everything runs in your browser (a share link only goes to whoever you send it to). JSON / CSV files are saved only to your device.<br>
+  広告なし・登録なし・追跡用の Cookie なし。計算はすべてブラウザの中で行います（共有リンクは送った相手にだけ届きます）。JSON・CSV もこの端末に保存されるだけです。
 - We only count page views with [GoatCounter](https://www.goatcounter.com/).<br>
   GoatCounter によるページビューの数（匿名）だけを計測しています。
 
@@ -76,6 +96,26 @@ Every tool has a 🔰 example button, 🔗 share link and 🖨 print view.<br>
 📅 [MeridiMeet](https://meridibrand.com/meet/) · 🐾 [MeridiLingo](https://meridibrand.com/lingo/) · 💻 [MeridiSync](https://meridistore.booth.pm/items/8790105) · 🌌 [MeridiStars](https://meridibrand.com/stars/) · 🌙 [MeridiMoon](https://meridibrand.com/moon/) · ☁️ [MeridiSkies](https://meridibrand.com/skies/) · 🪨 [MeridiGround](https://meridibrand.com/ground/) · 🌊 [MeridiDepths](https://meridibrand.com/depths/) · 🎮 [MeridiPlay](https://meridibrand.com/play/) · 🧰 [Meridi Tools](https://meridibrand.com/tools/)
 
 ## Changelog / 更新の記録
+### 🧮 v1.2.0 — 2026-12-29
+- 🎨 Six shared Meridi themes (saved as `meridi_theme`, shared with Forecast and other tools). The old Dark becomes ✨ Firefly, the old Normal becomes 🍵 Gentle<br>
+  共通6テーマ（保存名 meridi_theme・Forecast などと共有）。前の「ダーク」は ✨ 蛍火、「ノーマル」は 🍵 やさしい に
+- 🔠 Text size S / M / L in the 🎨 panel (drawing and graph canvases keep their size so taps stay accurate)<br>
+  🎨 の窓に文字の大きさ 小・中・大（方眼紙とグラフの絵は大きさを変えず、押す場所がずれない）
+- ✏️ Graph lines are thick (3.6 px) by default, with thin / normal / thick buttons; axis numbers have an outline<br>
+  グラフの線は太い（3.6px）が最初の設定。細い・ふつう・太いを選べる。目盛りの数字にふち
+- 🔍 Search all units from one box; Enter picks the top result<br>
+  1つの欄で全部の単位から探す。Enter でいちばん上に決まる
+- 💾 Save / load all favorites, history, settings and graph expressions as JSON; 📊 favorites & history as CSV (opens in Excel)<br>
+  お気に入り・履歴・設定・グラフの式を JSON で保存・読み込み。📊 お気に入りと履歴を CSV で（Excel で開ける）
+- 📈 Graph: table of values and data points as CSV<br>
+  グラフ：x と y の表と、点のデータを CSV で
+- 🍳 Kitchen measures in Numbers: tbsp / tsp / cup (200 mL) / gō ⇔ g for 18 ingredients; rice shows cooked weight and bowls<br>
+  数の道具に料理のはかり：大さじ・小さじ・カップ・合 ⇔ g（18種類）。米は炊いたあとの重さと茶碗の杯数も
+- 🛒 Best value in Numbers: compare 2–4 items per 100 g / 100 mL / item / m; mixed kinds of units are flagged<br>
+  数の道具にどっちがお得：2〜4個を 100g・100mL・1つ・1m あたりで比べる。種類のちがう単位は注意を出す
+- 📐 Favicon; unit categories in two even rows (3 or 2 columns on phones)<br>
+  ファビコン。分類のボタンを2段にそろえた（スマホは3列・2列）
+
 ### 🧮 v1.1.1 — 2026-12-25
 - 👆 Easier to tap: buttons are now 44–48 px or taller (header, tabs, categories, 🔰 examples, keypad, history list)<br>
   ボタンを押しやすく：高さ 44〜48px 以上に（上のボタン・タブ・分類・🔰 例・電卓のキー・履歴など）
